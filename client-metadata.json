@@ -1,0 +1,16 @@
+
+{
+  "client_id": "https://ranafcrgboy.github.io/zorvini-mcp-metadata/client-metadata.json",
+  "client_name": "Zorvini WF1 Automation",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
