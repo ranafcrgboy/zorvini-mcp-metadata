@@ -2,9 +2,9 @@
 {
   "client_id": "https://ranafcrgboy.github.io/zorvini-mcp-metadata/client-metadata.json",
   "client_name": "Zorvini WF1 Automation",
-  "redirect_uris": [
-  "https://vids-parade-story-represents.trycloudflare.com/callback"
-],
+"redirect_uris": [
+  "https://restaurant-harvest-cement-allen.trycloudflare.com/callback"
+]
   "grant_types": [
     "authorization_code",
     "refresh_token"
