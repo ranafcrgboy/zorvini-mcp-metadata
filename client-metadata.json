@@ -3,8 +3,8 @@
   "client_id": "https://ranafcrgboy.github.io/zorvini-mcp-metadata/client-metadata.json",
   "client_name": "Zorvini WF1 Automation",
   "redirect_uris": [
-    "https://america-concept-fire-wheel.trycloudflare.com/callback"
-  ],
+  "https://vids-parade-story-represents.trycloudflare.com/callback"
+],
   "grant_types": [
     "authorization_code",
     "refresh_token"
