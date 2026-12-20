@@ -1,0 +1,15 @@
+{
+    "client_id":  "https://ranafcrgboy.github.io/zorvini-mcp-metadata/wf2-client-metadata.json",
+    "client_name":  "Zorvini WF2 Automation",
+    "redirect_uris":  [
+                          "https://alot-forward-considerable-irrigation.trycloudflare.com/callback"
+                      ],
+    "grant_types":  [
+                        "authorization_code",
+                        "refresh_token"
+                    ],
+    "response_types":  [
+                           "code"
+                       ],
+    "token_endpoint_auth_method":  "none"
+}
